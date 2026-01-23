@@ -139,7 +139,7 @@ nav a:hover {
 /* Hero Section */
 #hero {
     height: 100vh;
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80');
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../images/hero-bg.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -220,6 +220,47 @@ nav a:hover {
     font-size: 0.95rem;
 }
 
+/* CEO Greeting Section */
+.greeting-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 50px 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.greeting-content {
+    text-align: center;
+}
+
+.greeting-intro {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--text-color);
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.greeting-text {
+    font-size: 1.05rem;
+    color: var(--text-light);
+    line-height: 1.9;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.greeting-signature {
+    margin-top: 40px;
+    text-align: right;
+}
+
+.signature-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
 /* Business Section */
 .business-grid {
     display: grid;
@@ -248,15 +289,15 @@ nav a:hover {
 
 /* Placeholder images - using gradients or solid colors if no URL */
 .hoist-img {
-    background-image: url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80');
+    background-image: url('../images/hero-bg.jpg');
 }
 
 .parts-img {
-    background-image: url('https://images.unsplash.com/photo-1565514020126-7c98c0b5ee3a?auto=format&fit=crop&q=80');
+    background-image: url('../images/parts-bg.jpg');
 }
 
 .rental-img {
-    background-image: url('https://images.unsplash.com/photo-1581092921461-eab62e97a783?auto=format&fit=crop&q=80');
+    background-image: url('../images/rental-bg.jpg');
 }
 
 .card-content {
@@ -369,6 +410,32 @@ nav a:hover {
     color: var(--primary-color);
     margin-bottom: 15px;
     letter-spacing: -1px;
+}
+
+.phone-number a {
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.phone-number a:hover {
+    opacity: 0.8;
+}
+
+.contact-info {
+    font-size: 1.2rem;
+    color: var(--text-color);
+    margin: 10px 0;
+}
+
+.contact-info a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.contact-info a:hover {
+    opacity: 0.8;
 }
 
 .phone-desc {
